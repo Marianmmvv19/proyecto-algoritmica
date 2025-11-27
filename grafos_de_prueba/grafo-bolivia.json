@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    { "id": 0, "label": "La Paz", "value": 40, "x": 217.5, "y": 315 },
+    { "id": 1, "label": "Oruro", "value": 30, "x": 247.5, "y": 412.5 },
+    { "id": 2, "label": "Cochabamba", "value": 40, "x": 300, "y": 330 },
+    { "id": 3, "label": "Potosí", "value": 30, "x": 300, "y": 502.5 },
+    { "id": 4, "label": "Sucre", "value": 35, "x": 412.5, "y": 510 },
+    { "id": 5, "label": "Tarija", "value": 30, "x": 405, "y": 652.5 },
+    { "id": 6, "label": "Santa Cruz", "value": 45, "x": 450, "y": 352.5 },
+    { "id": 7, "label": "Trinidad", "value": 25, "x": 315, "y": 217.5 },
+    { "id": 8, "label": "Cobija", "value": 20, "x": 195, "y": 7.5 }
+  ],
+  "edges": [
+    { "source": 0, "target": 1, "weight": 230 },
+    { "source": 0, "target": 2, "weight": 380 },
+    { "source": 1, "target": 2, "weight": 200 },
+    { "source": 1, "target": 3, "weight": 240 },
+    { "source": 2, "target": 4, "weight": 270 },
+    { "source": 2, "target": 6, "weight": 470 },
+    { "source": 3, "target": 4, "weight": 170 },
+    { "source": 3, "target": 5, "weight": 420 },
+    { "source": 4, "target": 5, "weight": 290 },
+    { "source": 4, "target": 6, "weight": 520 },
+    { "source": 6, "target": 7, "weight": 550 },
+    { "source": 7, "target": 8, "weight": 680 }
+  ]
+}

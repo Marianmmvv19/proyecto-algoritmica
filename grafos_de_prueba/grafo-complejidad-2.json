@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    { "id": 0, "label": "A", "value": 10, "x": 400, "y": 150 },
+    { "id": 1, "label": "B", "value": 20, "x": 250, "y": 300 },
+    { "id": 2, "label": "C", "value": 30, "x": 550, "y": 300 },
+    { "id": 3, "label": "D", "value": 40, "x": 400, "y": 450 },
+    { "id": 4, "label": "E", "value": 50, "x": 400, "y": 600 }
+  ],
+  "edges": [
+    { "source": 0, "target": 1, "weight": 8 },
+    { "source": 0, "target": 2, "weight": 6 },
+    { "source": 1, "target": 3, "weight": 10 },
+    { "source": 2, "target": 3, "weight": 9 },
+    { "source": 3, "target": 4, "weight": 7 },
+    { "source": 1, "target": 2, "weight": 12 },
+    { "source": 0, "target": 3, "weight": 15 }
+  ]
+}
